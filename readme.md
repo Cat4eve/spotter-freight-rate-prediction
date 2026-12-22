@@ -2,6 +2,8 @@
 
 The solution predicts the total posted rate in USD for each of 12,000 November–December 2025 loads and for a fixed lane on all 31 days of December. The same Ridge and CatBoost model serves both outputs.
 
+The completed [validation_predictions.csv](validation_predictions.csv) contains all 12,000 submission rows in template order.
+
 ## Run the assessment
 
 Use Python 3.11 or later. Place the four CSVs supplied with the assessment in the project root, using the filenames below, or pass their directory with `--data-dir`.
