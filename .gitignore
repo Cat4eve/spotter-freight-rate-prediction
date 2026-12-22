@@ -1,0 +1,17 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+catboost_info/
+eda_outputs/
+scorer_results/
+
+/freight-rate-ml-assessment-1-.pdf
+/train-test.csv
+/validation.csv
+/validation-predictions-template.csv
+/december-chart-inputs.csv
+/validation_predictions.csv
+/december_predictions.csv
+/freight_rate_report.pdf
+/loom_walkthrough.md

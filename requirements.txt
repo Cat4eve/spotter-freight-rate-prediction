@@ -1,0 +1,9 @@
+catboost>=1.2.8,<2
+matplotlib>=3.8,<4
+numpy>=1.26,<3
+pandas>=2.0,<3
+scikit-learn>=1.5,<2
+
+# Additional model families used by the exploratory scripts.
+lightgbm>=4.6,<5
+xgboost>=3,<4
